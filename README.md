@@ -1,48 +1,58 @@
-![Yan Engel — Independent creator](assets/profile-banner.svg)
+<img src="assets/profile-banner.svg" alt="Yan Engel. Evidence before claims." width="100%">
 
-[English](#english) · [Português](#português)
+[Português](#português)
 
-## English
+I'm an independent creator. I build small, local-first tools for people who work with AI agents. One selects what the agent reads, one checks which files can be trusted, and one brings files back when something goes wrong.
 
-I am Yan Engel, an independent creator exploring intelligent systems, local-first AI, automation and defensive security. My goal is to convert ambitious ideas into useful, reproducible technology that respects user autonomy and practical resource constraints.
+| Project | What it does | What it never does |
+| :-- | :-- | :-- |
+| [**ERGON**](https://github.com/engel214/ergon-context-efficiency)<br>Context Efficiency | Selects intact, traceable records within a byte budget. | Cuts a record short. The core never calls a model or the network. |
+| [**CERBERUS**](https://github.com/engel214/cerberus-evidence-gate)<br>Evidence Gate | Checks file integrity and gives an advisory trust decision. | Executes the content it inspects. |
+| [**AION**](https://github.com/engel214/aion-recovery-vault)<br>Recovery Vault | Saves explicit checkpoints and verifies them before restoring. | Overwrites an existing destination. |
 
-### What I explore
+Latest releases: [ERGON](https://github.com/engel214/ergon-context-efficiency/releases/latest), [CERBERUS](https://github.com/engel214/cerberus-evidence-gate/releases/latest), [AION](https://github.com/engel214/aion-recovery-vault/releases/latest).
 
-| Area | Focus |
-| --- | --- |
-| Intelligent systems | Modular software, context management, human-centered intelligence |
-| AI efficiency | Selective retrieval, local computation, measurable resource savings |
-| Automation | Reliable workflows, reversible actions and clear validation |
-| Security | Privacy by design, defensive architecture and integrity verification |
-| Research & design | Critical thinking, experimental evidence and purposeful interfaces |
+All three are early, MIT-licensed Python projects with tests you can run yourself. Each README says what was measured and what was not. None of them promises universal security, production recovery or provider quota savings.
 
-### Featured open projects
+### Working with others
 
-[**ERGON · Context Efficiency**](https://github.com/engel214/ergon-context-efficiency) is a local-first Python tool for selecting intact, traceable context records under explicit byte budgets. It is an early MIT-licensed project, with reproducible tests and documented retrieval trade-offs.
+- I contributed [four shared test cases](https://github.com/danielfullsite/memora-checks/pull/143) to Memora Checks, a regression tester for AI search. They were merged.
+- Its maintainer, [@danielfullsite](https://github.com/danielfullsite), [reviewed ERGON's published results](https://github.com/engel214/ergon-context-efficiency/issues/7#issuecomment-8047484662) and contributed [an optional observer](https://github.com/engel214/ergon-context-efficiency/pull/16) that names the questions that lose their source.
+- Reviews are welcome: [ERGON](https://github.com/engel214/ergon-context-efficiency/issues/7), [CERBERUS](https://github.com/engel214/cerberus-evidence-gate/issues/3), [AION](https://github.com/engel214/aion-recovery-vault/issues/3).
 
-[Explore the project](https://github.com/engel214/ergon-context-efficiency) · [Technical comparison](https://github.com/engel214/ergon-context-efficiency/blob/main/docs/COMPARISON.md) · [Roadmap](https://github.com/engel214/ergon-context-efficiency/blob/main/docs/ROADMAP.md)
+### How I work
 
-[**CERBERUS · Evidence Gate**](https://github.com/engel214/cerberus-evidence-gate) — bounded local file integrity verification and advisory context trust decisions; no execution, network or automatic containment. [Release and evidence](https://github.com/engel214/cerberus-evidence-gate/releases/tag/v0.1.0).
+- Verify what works and document what fails.
+- Save resources without damaging important information.
+- Treat security, clarity and human control as design requirements.
+- Build less where simplicity is enough.
 
-[**AION · Recovery Vault**](https://github.com/engel214/aion-recovery-vault) — explicit local checkpoints, whole-file deduplication and verification before recovery into new destinations. [Release and evidence](https://github.com/engel214/aion-recovery-vault/releases/tag/v0.1.0).
+### Check the drawing
 
-All three are early standalone open-source projects. Published code and synthetic fixtures are intentionally separate from private systems. No universal security, production recovery or provider quota claims.
+The 64 lines at the top are the 64 digits of the SHA-256 of "Evidence before claims.", from left to right. The longer the gold, the higher the digit. Change one letter and the whole drawing changes.
 
-### Principles
-
-- Evidence before claims. Verify what works and document what fails.
-- Efficiency without sacrificing the integrity of important information.
-- Security, clarity and human control are design requirements.
-- Build less where simplicity is enough; improve only where the improvement serves a purpose.
+```sh
+printf 'Evidence before claims.' | shasum -a 256
+```
 
 ---
 
 ## Português
 
-Sou Yan Engel, criador independente de sistemas e ferramentas. Tenho interesse em inteligência artificial local, arquiteturas modulares, automação, cibersegurança defensiva e pesquisa aplicada. Busco transformar ideias em soluções úteis, seguras, mensuráveis e reproduzíveis.
+Sou criador independente. Faço ferramentas pequenas e locais para quem trabalha com agentes de IA. Uma escolhe o que o agente lê, outra confere em quais arquivos dá para confiar e a terceira traz os arquivos de volta quando algo dá errado.
 
-Acredito na evolução contínua e na autonomia responsável: construir, testar, questionar e corrigir. Os projetos públicos que compartilho incluem [ERGON](https://github.com/engel214/ergon-context-efficiency), eficiência de contexto; [CERBERUS](https://github.com/engel214/cerberus-evidence-gate), verificação defensiva e evidências; e [AION](https://github.com/engel214/aion-recovery-vault), checkpoints e recuperação verificada.
+| Projeto | O que faz | O que nunca faz |
+| :-- | :-- | :-- |
+| [**ERGON**](https://github.com/engel214/ergon-context-efficiency)<br>Eficiência de contexto | Seleciona registros íntegros e rastreáveis dentro de um limite de bytes. | Cortar um registro. O núcleo não chama modelo nem usa a rede. |
+| [**CERBERUS**](https://github.com/engel214/cerberus-evidence-gate)<br>Verificação de evidências | Confere a integridade de arquivos e dá um parecer consultivo de confiança. | Executar o conteúdo que inspeciona. |
+| [**AION**](https://github.com/engel214/aion-recovery-vault)<br>Recuperação verificada | Guarda checkpoints explícitos e os verifica antes de restaurar. | Sobrescrever um destino que já existe. |
+
+Os três são projetos iniciais em Python, com licença MIT e testes que você pode repetir. Cada README diz o que foi medido e o que não foi. Nenhum promete segurança universal, recuperação em produção ou economia de cota.
+
+### Com outras pessoas
+
+- Contribuí com [quatro casos de teste](https://github.com/danielfullsite/memora-checks/pull/143) para o Memora Checks, que acusa quando uma busca com IA piora. Eles foram aceitos.
+- Quem mantém o projeto, [@danielfullsite](https://github.com/danielfullsite), [revisou os resultados publicados do ERGON](https://github.com/engel214/ergon-context-efficiency/issues/7#issuecomment-8047484662) e contribuiu com [um observador opcional](https://github.com/engel214/ergon-context-efficiency/pull/16) que aponta quais perguntas perderam a fonte.
+- Revisões são bem-vindas: [ERGON](https://github.com/engel214/ergon-context-efficiency/issues/7), [CERBERUS](https://github.com/engel214/cerberus-evidence-gate/issues/3), [AION](https://github.com/engel214/aion-recovery-vault/issues/3).
 
 > Curioso o suficiente para entender que preciso ser melhor.
-
-**Ideias ambiciosas. Engenharia verificável. Evolução contínua.**
