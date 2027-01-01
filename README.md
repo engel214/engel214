@@ -1,35 +1,53 @@
 <img src="assets/profile-banner.svg" alt="Yan Engel. Evidence before claims." width="100%">
 
-[Português](#português)
+# Yan Engel
 
-I'm an independent creator. I build small, local-first tools for people who work with AI agents. One selects what the agent reads, one checks which files can be trusted, and one brings files back when something goes wrong.
+**Founder of ENGELION · Independent developer and researcher · Medical student**
 
-| Project | What it does | What it never does |
+[ORCID](https://orcid.org/0009-0009-3041-4064) · [ENGELION on Instagram](https://www.instagram.com/use.engelion/) · [Português](#português)
+
+I build local-first AI systems and open-source tools at the intersection of software engineering, information retrieval, evidence integrity and operational resilience. My work emphasizes reproducible evaluation, documented limitations and human oversight.
+
+## ENGELION
+
+ENGELION is an evolving AI ecosystem shaped by human intent, continuity, memory, specialized agents and responsible autonomy. Its development distinguishes implemented capabilities from experimental prototypes and future objectives.
+
+*Ex Chao, Intelligentia.*
+
+**Many minds. One direction: yours.**
+
+ENGELION is dedicated to the memory of my father, Carlos Antonio Engel.
+
+## Selected open-source projects
+
+| Project | Purpose and scope | Published evidence |
 | :-- | :-- | :-- |
-| [**ERGON**](https://github.com/engel214/ergon-context-efficiency)<br>Context Efficiency | Selects intact, traceable records within a byte budget. | Cuts a record short. The core never calls a model or the network. |
-| [**CERBERUS**](https://github.com/engel214/cerberus-evidence-gate)<br>Evidence Gate | Checks file integrity and gives an advisory trust decision. | Executes the content it inspects. |
-| [**AION**](https://github.com/engel214/aion-recovery-vault)<br>Recovery Vault | Saves explicit checkpoints and verifies them before restoring. | Overwrites an existing destination. |
+| [**ERGON**](https://github.com/engel214/ergon-context-efficiency) | Deterministic context selection with intact records and provenance. The core does not call models or the network. | [v0.6.0](https://github.com/engel214/ergon-context-efficiency/releases/tag/v0.6.0): 104 tests; SciFact evaluation, 5,183 documents and 300 queries. |
+| [**CERBERUS**](https://github.com/engel214/cerberus-evidence-gate) | Advisory evidence integrity checks; never executes inspected content. Not an antivirus or a sandbox. | [v0.2.1](https://github.com/engel214/cerberus-evidence-gate/releases/tag/v0.2.1): 52 regression tests. |
+| [**AION**](https://github.com/engel214/aion-recovery-vault) | Verified file checkpoints and restore operations; refuses existing destinations. Not a live database or whole-system backup guarantee. | [v0.3.0](https://github.com/engel214/aion-recovery-vault/releases/tag/v0.3.0): 43 tests; 32 synthetic recoveries and 128 byte-identical restored files. |
 
-Latest releases: [ERGON](https://github.com/engel214/ergon-context-efficiency/releases/latest), [CERBERUS](https://github.com/engel214/cerberus-evidence-gate/releases/latest), [AION](https://github.com/engel214/aion-recovery-vault/releases/latest).
+The Python tools have no mandatory runtime dependencies. Current development branches use Apache-2.0; the linked historical releases retain their MIT license. See each repository's license and notices for exact scope and third-party contributions.
 
-All three are early, MIT-licensed Python projects with tests you can run yourself. Each README says what was measured and what was not. None of them promises universal security, production recovery or provider quota savings.
+## Research interests
 
-### Working with others
+- Local-first, resource-conscious AI and multi-agent systems
+- Retrieval evaluation, context efficiency and evidence provenance
+- Defensive security and recoverable software
+- Reproducible experimentation and scientific methodology
 
-- I contributed [four shared test cases](https://github.com/danielfullsite/memora-checks/pull/143) to Memora Checks, a regression tester for AI search. They were merged.
-- Its maintainer, [@danielfullsite](https://github.com/danielfullsite), [reviewed ERGON's published results](https://github.com/engel214/ergon-context-efficiency/issues/7#issuecomment-8047484662) and contributed [an optional observer](https://github.com/engel214/ergon-context-efficiency/pull/16) that names the questions that lose their source.
-- Reviews are welcome: [ERGON](https://github.com/engel214/ergon-context-efficiency/issues/7), [CERBERUS](https://github.com/engel214/cerberus-evidence-gate/issues/3), [AION](https://github.com/engel214/aion-recovery-vault/issues/3).
+My medical studies inform my interest in evidence and critical reasoning. These projects are not clinically validated software.
 
-### How I work
+## Open-source collaboration
 
-- Verify what works and document what fails.
-- Save resources without damaging important information.
-- Treat security, clarity and human control as design requirements.
-- Build less where simplicity is enough.
+- [Memora Checks #143](https://github.com/danielfullsite/memora-checks/pull/143): four shared synthetic evaluation cases, merged.
+- [Brazilian Portuguese documentation (#188)](https://github.com/danielfullsite/memora-checks/pull/188) and [Haystack integration guide (#191)](https://github.com/danielfullsite/memora-checks/pull/191): reviewed by the maintainer, awaiting integration as of 1 January 2027.
+- I acknowledge [@danielfullsite](https://github.com/danielfullsite) for the external [review of published ERGON results](https://github.com/engel214/ergon-context-efficiency/issues/7#issuecomment-8047484662) and the optional [paired report](https://github.com/engel214/ergon-context-efficiency/pull/12), [manual observer](https://github.com/engel214/ergon-context-efficiency/pull/16) and [automated observer](https://github.com/engel214/ergon-context-efficiency/pull/19). The projects remain independent.
 
-### Check the drawing
+I welcome reproducible evaluations, technical criticism and collaboration. Negative findings matter as much as positive ones.
 
-The 64 lines at the top are the 64 digits of the SHA-256 of "Evidence before claims.", from left to right. The longer the gold, the higher the digit. Change one letter and the whole drawing changes.
+## Evidence before claims
+
+The 64 radial marks in the banner encode the SHA-256 digest of the phrase below:
 
 ```sh
 printf 'Evidence before claims.' | shasum -a 256
@@ -39,20 +57,44 @@ printf 'Evidence before claims.' | shasum -a 256
 
 ## Português
 
-Sou criador independente. Faço ferramentas pequenas e locais para quem trabalha com agentes de IA. Uma escolhe o que o agente lê, outra confere em quais arquivos dá para confiar e a terceira traz os arquivos de volta quando algo dá errado.
+**Fundador do ENGELION · Desenvolvedor e pesquisador independente · Estudante de Medicina**
 
-| Projeto | O que faz | O que nunca faz |
+[ORCID](https://orcid.org/0009-0009-3041-4064) · [ENGELION no Instagram](https://www.instagram.com/use.engelion/)
+
+Desenvolvo sistemas de IA locais e ferramentas open source na interseção entre engenharia de software, recuperação de informação, integridade de evidências e resiliência operacional. Meu trabalho prioriza avaliação reproduzível, documentação de limites e supervisão humana.
+
+### ENGELION
+
+Ecossistema de IA em evolução, orientado pela intenção humana, continuidade, memória, agentes especializados e autonomia responsável. O desenvolvimento diferencia capacidades implementadas, protótipos experimentais e objetivos futuros.
+
+*Ex Chao, Intelligentia.*
+
+**Muitas inteligências. Uma direção: a sua.**
+
+Dedico o ENGELION à memória de meu pai, Carlos Antonio Engel.
+
+### Projetos open source
+
+| Projeto | Propósito e escopo | Evidência publicada |
 | :-- | :-- | :-- |
-| [**ERGON**](https://github.com/engel214/ergon-context-efficiency)<br>Eficiência de contexto | Seleciona registros íntegros e rastreáveis dentro de um limite de bytes. | Cortar um registro. O núcleo não chama modelo nem usa a rede. |
-| [**CERBERUS**](https://github.com/engel214/cerberus-evidence-gate)<br>Verificação de evidências | Confere a integridade de arquivos e dá um parecer consultivo de confiança. | Executar o conteúdo que inspeciona. |
-| [**AION**](https://github.com/engel214/aion-recovery-vault)<br>Recuperação verificada | Guarda checkpoints explícitos e os verifica antes de restaurar. | Sobrescrever um destino que já existe. |
+| [**ERGON**](https://github.com/engel214/ergon-context-efficiency) | Seleção determinística de contexto, registros íntegros e rastreabilidade. O núcleo não chama modelos nem redes. | [v0.6.0](https://github.com/engel214/ergon-context-efficiency/releases/tag/v0.6.0): 104 testes; avaliação SciFact com 5.183 documentos e 300 consultas. |
+| [**CERBERUS**](https://github.com/engel214/cerberus-evidence-gate) | Verificação consultiva de integridade; não executa conteúdos inspecionados. Não é antivírus nem sandbox. | [v0.2.1](https://github.com/engel214/cerberus-evidence-gate/releases/tag/v0.2.1): 52 testes de regressão. |
+| [**AION**](https://github.com/engel214/aion-recovery-vault) | Checkpoints e recuperação verificável de arquivos; recusa destinos existentes. Não garante backup de sistema completo ou banco ativo. | [v0.3.0](https://github.com/engel214/aion-recovery-vault/releases/tag/v0.3.0): 43 testes, 32 recuperações sintéticas e 128 arquivos idênticos byte a byte. |
 
-Os três são projetos iniciais em Python, com licença MIT e testes que você pode repetir. Cada README diz o que foi medido e o que não foi. Nenhum promete segurança universal, recuperação em produção ou economia de cota.
+As ferramentas Python não possuem dependências obrigatórias de execução. As branches atuais de desenvolvimento usam Apache-2.0; as versões históricas indicadas preservam a licença MIT. Consulte as licenças e avisos de cada repositório para conhecer o escopo e as contribuições de terceiros.
 
-### Com outras pessoas
+### Interesses de pesquisa
 
-- Contribuí com [quatro casos de teste](https://github.com/danielfullsite/memora-checks/pull/143) para o Memora Checks, que acusa quando uma busca com IA piora. Eles foram aceitos.
-- Quem mantém o projeto, [@danielfullsite](https://github.com/danielfullsite), [revisou os resultados publicados do ERGON](https://github.com/engel214/ergon-context-efficiency/issues/7#issuecomment-8047484662) e contribuiu com [um observador opcional](https://github.com/engel214/ergon-context-efficiency/pull/16) que aponta quais perguntas perderam a fonte.
-- Revisões são bem-vindas: [ERGON](https://github.com/engel214/ergon-context-efficiency/issues/7), [CERBERUS](https://github.com/engel214/cerberus-evidence-gate/issues/3), [AION](https://github.com/engel214/aion-recovery-vault/issues/3).
+IA local, sistemas multiagentes, eficiência contextual, avaliação de recuperação de informação, rastreabilidade, segurança defensiva, continuidade operacional e experimentação reproduzível.
 
-> Curioso o suficiente para entender que preciso ser melhor.
+Minha formação em Medicina contribui para meu interesse em evidências e raciocínio crítico. Estes softwares não constituem ferramentas clínicas validadas.
+
+### Colaboração open source
+
+- [Memora Checks #143](https://github.com/danielfullsite/memora-checks/pull/143): quatro casos sintéticos de avaliação, integrados.
+- [Tradução PT-BR (#188)](https://github.com/danielfullsite/memora-checks/pull/188) e [guia Haystack (#191)](https://github.com/danielfullsite/memora-checks/pull/191): revisados pelo mantenedor; aguardando integração em 01/01/2027.
+- Reconheço [@danielfullsite](https://github.com/danielfullsite) pela [revisão técnica dos resultados públicos do ERGON](https://github.com/engel214/ergon-context-efficiency/issues/7#issuecomment-8047484662) e por suas contribuições ao [relatório pareado](https://github.com/engel214/ergon-context-efficiency/pull/12), [observador manual](https://github.com/engel214/ergon-context-efficiency/pull/16) e [observador automático](https://github.com/engel214/ergon-context-efficiency/pull/19), opcionais. Os projetos permanecem independentes.
+
+Avaliações reproduzíveis, críticas técnicas e colaboração são bem-vindas. Resultados negativos importam tanto quanto positivos.
+
+**Evidências antes de afirmações.**
