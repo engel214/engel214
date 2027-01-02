@@ -1,10 +1,10 @@
-<img src="assets/profile-banner.svg" alt="Yan Engel. Evidence before claims." width="100%">
+<img src="assets/yan-engel-optica-ii.png" alt="Yan Engel — Creator of ENGELION. Evidence before claims. ERGON, CERBERUS and AION." width="100%">
 
 # Yan Engel
 
 **Founder of ENGELION · Independent developer and researcher · Medical student**
 
-[ORCID](https://orcid.org/0009-0009-3041-4064) · [ENGELION on Instagram](https://www.instagram.com/use.engelion/) · [Português](#português)
+[ORCID](https://orcid.org/0009-0009-3041-4064) · [LinkedIn](https://www.linkedin.com/in/engel214/) · [ENGELION on Instagram](https://www.instagram.com/use.engelion/) · [Português](#português)
 
 I build local-first AI systems and open-source tools at the intersection of software engineering, information retrieval, evidence integrity and operational resilience. My work emphasizes reproducible evaluation, documented limitations and human oversight.
 
@@ -47,7 +47,7 @@ I welcome reproducible evaluations, technical criticism and collaboration. Negat
 
 ## Evidence before claims
 
-The 64 radial marks in the banner encode the SHA-256 digest of the phrase below:
+The 64 radial marks in the [previous banner](assets/profile-banner.svg), preserved as part of the design history, encode the SHA-256 digest of the phrase below:
 
 ```sh
 printf 'Evidence before claims.' | shasum -a 256
@@ -59,7 +59,7 @@ printf 'Evidence before claims.' | shasum -a 256
 
 **Fundador do ENGELION · Desenvolvedor e pesquisador independente · Estudante de Medicina**
 
-[ORCID](https://orcid.org/0009-0009-3041-4064) · [ENGELION no Instagram](https://www.instagram.com/use.engelion/)
+[ORCID](https://orcid.org/0009-0009-3041-4064) · [LinkedIn](https://www.linkedin.com/in/engel214/) · [ENGELION no Instagram](https://www.instagram.com/use.engelion/)
 
 Desenvolvo sistemas de IA locais e ferramentas open source na interseção entre engenharia de software, recuperação de informação, integridade de evidências e resiliência operacional. Meu trabalho prioriza avaliação reproduzível, documentação de limites e supervisão humana.
 
@@ -98,3 +98,5 @@ Minha formação em Medicina contribui para meu interesse em evidências e racio
 Avaliações reproduzíveis, críticas técnicas e colaboração são bem-vindas. Resultados negativos importam tanto quanto positivos.
 
 **Evidências antes de afirmações.**
+
+<p align="center"><img src="assets/ye-assinatura.png" alt="Y.E. — assinatura visual de Yan Engel" width="160"></p>
